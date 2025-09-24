@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es-mx">
+<head>
+    <meta charset="UTF-8"> 
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eres lo mejor de mi vida </title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header class="header">
+    </header>
+    <main class="presentacion">
+        <section class="presentacion__contenido">
+            <h1 class="presentacion__contenido__titulo">
+                Te amo como no tienes idea.
+                <strong class="titulo-destaque">Escribe la contraseña.
+                <p class="presentacion__contenido__texto"> Pista: Es una fecha especial</p>
+                </strong></h1>
+                <input class="password" type="password" id="password" placeholder="****" readonly>
+            <div class="keypad">
+                <button class="btn" onclick="addDigit('1')">1</button>
+                <button class="btn" onclick="addDigit('2')">2</button>
+                <button class="btn" onclick="addDigit('3')">3</button>
+                <button class="btn" onclick="addDigit('4')">4</button>
+                <button class="btn" onclick="addDigit('5')">5</button>
+                <button class="btn" onclick="addDigit('6')">6</button>
+                <button class="btn" onclick="addDigit('7')">7</button>
+                <button class="btn" onclick="addDigit('8')">8</button>
+                <button class="btn" onclick="addDigit('9')">9</button>
+                <button class="btn" onclick="clearInput()">C</button>
+                <button class="btn" onclick="addDigit('0')">0</button>
+                <button class="btn" onclick="checkPassword()" id="enter">Entrar</button>
+            </div>
+        </div>
+        <script src="app.js"></script>
+        </section>
+            <img class="presentacion__imagen" src="sumikko-gurashi-cute.gif" alt="Gif de Sumikko Gurashi">
+    </main>
+</body>
+</html>
